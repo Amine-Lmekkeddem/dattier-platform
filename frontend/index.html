@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostic du palmier dattier</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Palmier<b>Scan</b></a><a class="small" href="/admin/">Espace administrateur</a></div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Photographiez la palme. Obtenez un diagnostic.</h1>
+    <p>Déposez une ou plusieurs photos de feuilles ou de palmes : le modèle identifie la maladie, la carence ou l’attaque de parasites, et vous indique son degré de confiance. Aucun compte n’est nécessaire.</p>
+  </section>
+
+  <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choisir des images">
+    <strong>Glissez vos photos ici</strong>
+    <span class="muted">ou cliquez pour les choisir — JPEG, PNG ou WebP, jusqu’à <span id="maxinfo">10</span> images</span>
+    <input id="file" type="file" accept="image/*" multiple hidden>
+  </div>
+  <div id="previews" class="previews" aria-live="polite"></div>
+  <div class="actions"><button id="go" class="btn primary" disabled>Lancer le diagnostic</button><button id="clear" class="btn" hidden>Tout retirer</button><span id="status" class="muted" role="status"></span></div>
+  <section id="results" class="results" aria-live="polite"></section>
+
+  <section class="history">
+    <h2>Historique de cette session</h2>
+    <p class="muted small">Cet historique reste dans votre navigateur le temps de la visite : il sera vide à votre prochain passage.</p>
+    <div id="hist" class="hist-grid"></div>
+  </section>
+</main>
+<footer><div class="wrap">Le diagnostic est une aide à la décision. En cas de doute, faites confirmer par un technicien agricole. Les images envoyées sont conservées pour améliorer le modèle.</div></footer>
+<script src="/js/common.js"></script>
+<script src="/js/public.js"></script>
+</body>
+</html>

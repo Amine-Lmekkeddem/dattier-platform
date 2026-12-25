@@ -1,0 +1,10 @@
+services:
+  web:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    ports: ["8001:8000"]
+    env_file: .env
+    volumes:
+      - ./storage:/storage                                   # base, images, dataset validé, versions du modèle
+      - ./backend/app/ml/artifacts:/app/backend/app/ml/artifacts   # modèle en production
+      - ./data/splits:/data:ro
+    restart: unless-stopped
